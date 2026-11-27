@@ -20,14 +20,19 @@ Windows 10/11 x64, administrator rights, and network access on first run (two co
 
 ## Use it
 
-1. Download `KM2DS.exe` from [Releases](../../releases) and keep it in a permanent folder (no release yet: see "Run from source" below).
-2. Right-click → **Run as administrator**.
-3. Follow the setup wizard (download the service, install the driver, start the service). A reboot is needed after the driver install.
-4. Press **Start / restart** on the overview page, connect your streaming client, then press `ScrollLock` in game to take over the keyboard and mouse. `Pause` switches to a real controller and back.
+1. Download the source zip from [Releases](https://github.com/minweiS/KM2DS/releases) (there is no packaged exe yet) and unzip it into a permanent folder.
+2. Install Python 3.11, then run `pip install -r requirements.txt` in that folder.
+3. Double-click `KM2DS.bat` and approve the administrator prompt.
+4. Follow the setup wizard (download the service, install the driver, start the service). A reboot is needed after the driver install.
+5. Press **Start / restart** on the overview page, connect your streaming client, then press `ScrollLock` in game to take over the keyboard and mouse. `Pause` switches to a real controller and back.
+
+If you cannot find `KM2DS.bat` after unzipping, you are one folder too high. The detailed guides are in Chinese: [quick start](docs/QUICKSTART.md), [troubleshooting](docs/TROUBLESHOOTING.md).
 
 Default layout (set up for GTA6; change it in the app if you play something else): `WASD` left stick, mouse right stick, left/right mouse button = R2/L2, `Space` `Ctrl` `R` `F` = ✕ ○ □ △, `IJKL` D-pad.
 
 ## Run from source
+
+To modify the code or track the latest version, clone the repository. You need Python 3.11 and PyQt5.
 
 ```
 git clone <repository URL> KM2DS
