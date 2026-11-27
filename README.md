@@ -2,7 +2,7 @@
 
 把电脑上的键盘和鼠标变成一台**真正的 DualSense 手柄**。Windows 设备管理器里能看到 `VID_054C & PID_0CE6`，游戏里显示 ✕ ○ □ △ 的按键提示，而不是"识别成一个 Xbox 手柄"。
 
-典型用法：PS5 开 Remote Play，电脑上用 [PS Remote Play 官方客户端](https://remoteplay.dl.playstation.net/remoteplay/)、[chiaki-ng](https://github.com/streetpea/chiaki-ng) 或 Veyra 串流，再开 KM2DS，就能用键鼠玩 GTA6 这类没有键鼠支持的游戏。
+典型用法：PS5 开 Remote Play，电脑上用串流客户端连上 PS5，再开 KM2DS，就能用键鼠玩 GTA6 这类没有键鼠支持的游戏。串流客户端只在 **Veyra** 上测试过（PS Remote Play 官方客户端、chiaki-ng 没有测过，见[已知限制](#已知限制)）。
 
 > **和 VIIPER 的关系**：造出虚拟手柄的是上游开源项目 [VIIPER](https://github.com/DualSenseClient/VIIPER)（GPL-3.0，已归档）。KM2DS 是它的键鼠前端，负责把键鼠输入翻译成 DualSense 报文喂给 VIIPER，外加一套装环境、改键、调手感的图形界面。本项目不是 VIIPER 本体，也不修改它。
 
@@ -41,7 +41,9 @@
 | L3 / R3 | `Shift` / `C` | PS / 触摸板 | `P` / `M` |
 | Create / Options | `PrintScreen` / `1` | | |
 
-另外两个功能键：`ScrollLock` 切换"键鼠接管 / 不接管"，`Pause` 切换"键鼠 / 真实手柄"。所有键都能在「键位对照」页改。
+另外两个功能键：`ScrollLock` 切换"键鼠接管 / 不接管"，`Pause` 切换"键鼠 / 真实手柄"。
+
+默认键位和手感参数是**按 GTA6 的使用习惯设的**，玩别的游戏建议按自己的习惯改一改。所有键都能在「键位对照」页改，手感在「设置」页改。
 
 ## 调手感
 
@@ -111,6 +113,7 @@ docs/                其余文档
 
 ## 已知限制
 
+- 只在 **Veyra（Veyra-NRVideo）串流 PS5** 上实测过，游戏主要试的是 GTA6。PS Remote Play 官方客户端、chiaki-ng 理论上可用，但没有测试过，欢迎反馈。
 - 只支持 DualSense（PS5 手柄）这一种设备类型。
 - `Pause` 切换真实手柄只支持 **USB 连接电脑**的手柄；蓝牙连接的手柄切回去后，串流客户端可能仍停在真手柄上。
 - 灵敏度、平滑这些手感参数没有在大量游戏里验证过，欢迎反馈。完整的未验证清单见[待实机验证清单](docs/PENDING-VERIFY.md)。

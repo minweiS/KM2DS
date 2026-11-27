@@ -5,7 +5,7 @@
 ## 一、准备
 
 - Windows 10 / 11，64 位
-- PS5 和电脑在同一个网络，电脑上装好串流客户端（PS Remote Play 官方客户端、chiaki-ng、Veyra 都可以）
+- PS5 和电脑在同一个网络，电脑上装好串流客户端（目前只在 Veyra 上测试过；PS Remote Play 官方客户端、chiaki-ng 没有测过）
 - 第一次配置需要联网，下载两个组件共约 31 MB
 
 ## 二、第一次打开

@@ -2,7 +2,7 @@
 
 KM2DS turns your PC's keyboard and mouse into a **real DualSense controller**. Windows sees `VID_054C & PID_0CE6`, and games show the ✕ ○ □ △ button prompts instead of treating it as an Xbox pad.
 
-Typical use: start Remote Play on the PS5, connect from Windows with the official client, [chiaki-ng](https://github.com/streetpea/chiaki-ng) or Veyra, run KM2DS, and play games without keyboard/mouse support (GTA6, for example).
+Typical use: start Remote Play on the PS5, connect from Windows with a streaming client, run KM2DS, and play games without keyboard/mouse support (GTA6, for example). Only **Veyra** has been tested; the official PS Remote Play client and chiaki-ng are untested.
 
 > **Relation to VIIPER**: the virtual controller is created by the upstream project [VIIPER](https://github.com/DualSenseClient/VIIPER) (GPL-3.0, archived). KM2DS is its keyboard/mouse front end: it translates keyboard and mouse input into DualSense reports, and adds a GUI for setup, key mapping and feel. This project is not VIIPER and does not modify it.
 
@@ -25,7 +25,7 @@ Windows 10/11 x64, administrator rights, and network access on first run (two co
 3. Follow the setup wizard (download the service, install the driver, start the service). A reboot is needed after the driver install.
 4. Press **Start / restart** on the overview page, connect your streaming client, then press `ScrollLock` in game to take over the keyboard and mouse. `Pause` switches to a real controller and back.
 
-Default layout: `WASD` left stick, mouse right stick, left/right mouse button = R2/L2, `Space` `Ctrl` `R` `F` = ✕ ○ □ △, `IJKL` D-pad.
+Default layout (set up for GTA6; change it in the app if you play something else): `WASD` left stick, mouse right stick, left/right mouse button = R2/L2, `Space` `Ctrl` `R` `F` = ✕ ○ □ △, `IJKL` D-pad.
 
 ## Run from source
 
