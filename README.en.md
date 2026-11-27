@@ -35,7 +35,7 @@ Default layout (set up for GTA6; change it in the app if you play something else
 To modify the code or track the latest version, clone the repository. You need Python 3.11 and PyQt5.
 
 ```
-git clone <repository URL> KM2DS
+git clone https://github.com/minweiS/KM2DS.git KM2DS
 cd KM2DS
 pip install -r requirements.txt
 KM2DS.bat

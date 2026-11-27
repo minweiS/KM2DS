@@ -64,7 +64,7 @@
 想改代码或者用最新版，可以克隆仓库。需要 Python 3.11（开发时使用的版本）和 PyQt5。
 
 ```
-git clone <仓库地址> KM2DS
+git clone https://github.com/minweiS/KM2DS.git KM2DS
 cd KM2DS
 pip install -r requirements.txt
 KM2DS.bat
