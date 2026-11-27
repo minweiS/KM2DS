@@ -1,0 +1,57 @@
+{
+  "_说明": "改完保存 1 秒内自动生效，不用重启（device_type 与 start_active 需重开 km2ds）。键名对照表见 docs/CONFIG.md。",
+  "toggle_key": "ScrollLock",
+  "mute_key": "Pause",
+  "start_active": false,
+  "exclusive_hold": false,
+  "device_type": "dualsense",
+  "send_hz": 500,
+  "deadzone": 0.0,
+  "mouse_sens": 100.0,
+  "mouse_smooth": 0.6,
+  "mouse_curve": 1.0,
+  "stick_smooth": 0.45,
+  "trigger_smooth": 0.55,
+  "mouse_input": "cursor",
+  "mouse_mode": "position",
+  "mouse_tau_ms": 25,
+  "mouse_full_speed": 2000,
+  "anti_deadzone": 0.0,
+  "invert_y": false,
+  "mouse_dz": 0,
+  "hide_cursor": true,
+  "focus_processes": [],
+  "touchpad_key": "",
+  "r2_half_key": "",
+  "l2_half_key": "",
+  "bindings": {
+    "Q": "l1",
+    "E": "r1",
+    "Shift": "l3",
+    "C": "r3",
+    "P": "ps",
+    "R": "square",
+    "PrintScreen": "create",
+    "Space": "cross",
+    "1": "options",
+    "F": "triangle",
+    "Ctrl": "circle",
+    "M": "touchpad"
+  },
+  "sticks": {
+    "left_up": "W",
+    "left_left": "A",
+    "left_down": "S",
+    "left_right": "D"
+  },
+  "dpad": {
+    "up": "I",
+    "left": "J",
+    "down": "K",
+    "right": "L"
+  },
+  "triggers": {
+    "r2": "MouseLeft",
+    "l2": "MouseRight"
+  }
+}

@@ -1,0 +1,32 @@
+# 二进制与安装包（体积大、可重新下载，不进版本库）
+viiper.exe
+_setup/
+*.exe
+*.dll
+*.zip
+
+# 运行时产物（pid、状态、图层位置都收在 runtime/）
+runtime/
+*.pid
+*.log
+*.stop
+*.debug
+km2ds_state.json
+overlay.json
+__pycache__/
+*.pyc
+
+# 系统 / 编辑器
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# 打包产物 / 测试缓存
+dist/
+build/
+.pytest_cache/
+*.part
+
+# 界面保存配置时留的备份
+config/*.bak
